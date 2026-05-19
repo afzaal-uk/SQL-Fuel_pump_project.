@@ -1,2 +1,3 @@
 # SQL-Fuel_pump_project.
-my first project and journey as a data analyst and to go on
+My first project and journey as a data analyst and to go on best of luck and wishes to me.
+Author-Afzaal
