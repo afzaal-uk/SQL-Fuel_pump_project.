@@ -1,0 +1,9 @@
+SELECT
+    PRODGRP1,
+    COUNT(*) AS lines,
+    AVG(COST) AS avg_cost,
+    AVG(SELL) AS avg_sell,
+    (AVG(SELL) - AVG(COST)) / AVG(SELL) * 100 AS avg_margin_percent
+FROM SALES_HISTORY
+WHERE PRODGRP1 IN ('BAKERY', 'KIOSK', 'CATERING', 'CONFECT')
+GROUP BY PRODGRP1;
