@@ -1,4 +1,4 @@
-# 03-SQL-analysis-KeyStore
+# SQL-analysis-KeyStore
 
 ## Retail Sales Analysis using SQL
 
